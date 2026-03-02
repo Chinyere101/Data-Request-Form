@@ -47,8 +47,8 @@ namespace YourNamespace
                 ";
 
                 MailMessage mail = new MailMessage();
-                mail.From = new MailAddress("onyiiukaegbu@gmail.com"); // CHANGE to valid sender (e.g. irim@ttu.edu)
-                mail.To.Add("onyiiukaegbu@gmail.com");                 // CHANGE to real recipient (e.g. irim@ttu.edu)
+                mail.From = new MailAddress("abcd@gmail.com"); // CHANGE to valid sender (e.g. irim@ttu.edu)
+                mail.To.Add("abcd@gmail.com");                 // CHANGE to real recipient (e.g. irim@ttu.edu)
                 mail.Subject = "New Online Data Request: " + txtRequestTitle.Text;
                 mail.Body = body;
                 mail.IsBodyHtml = true;
@@ -126,8 +126,8 @@ namespace YourNamespace
                 smtp.EnableSsl = true;            // Required for Gmail
                 smtp.UseDefaultCredentials = false;
                 smtp.Credentials = new System.Net.NetworkCredential(
-                    "onyiiukaegbu@gmail.com",        // ← Your full Gmail address
-                    "vgdhaiyetnwuuusy"  // ← The App Password you generated (NO spaces!)
+                    "abcd@gmail.com",        // ← Your full Gmail address
+                    "************"  // ← The App Password you generated (NO spaces!)
                 );
 
                 smtp.Send(mail);
@@ -153,4 +153,5 @@ namespace YourNamespace
             txtRequestDetails.Text = "";
         }
     }
+
 }
